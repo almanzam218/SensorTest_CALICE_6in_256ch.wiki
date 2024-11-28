@@ -33,7 +33,15 @@ The Probe Station is not only an electronical device, it needs a solid and sturd
 
 [Here](https://github.com/almanzam218/SensorTest_CALICE_6in_256ch/wiki/Hardware) every external element made for the Probe Station's structure.
 
-  
+## Troubleshooting
+
+Errores de instrumentacion
+
+Error de desconectar USB
+
+Error del interlock
+
+Errores dentro del programa
 
 
 
