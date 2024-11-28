@@ -19,6 +19,8 @@ The instruments set consist of:
 
 ## Cable connection
 
+To control the LabVIEW program it is important to link
+
   
 
 
