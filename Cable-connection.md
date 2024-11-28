@@ -1,6 +1,6 @@
 This page consists of a sequence of images with the proper cable connection between the instrumentation, the PC and the Probe Station.
 
-* IEEE-488 GPIB
+* IEEE-488 GPIB ****falta poner las conexiones a la instrumentacion****
 
 ![GPIB cable type 1](https://github.com/user-attachments/assets/c61f2ec1-035a-4832-843c-044139d6ad4b)
 
