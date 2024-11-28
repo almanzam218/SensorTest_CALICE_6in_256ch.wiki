@@ -4,12 +4,19 @@ This page consists of a sequence of images with the proper cable connection betw
 
 ![GPIB cable type 1](https://github.com/user-attachments/assets/c61f2ec1-035a-4832-843c-044139d6ad4b)
 
-![Male conector 1_1](https://github.com/user-attachments/assets/06635896-6dc8-4662-802b-462fefcab60d)
+![Male connector 1_1](https://github.com/user-attachments/assets/06635896-6dc8-4662-802b-462fefcab60d)
 
-![Male conector 1_1](https://github.com/user-attachments/assets/1c9434c8-b2f8-46f9-a373-f821b447bcbd)
+![Male connector 1_1](https://github.com/user-attachments/assets/1c9434c8-b2f8-46f9-a373-f821b447bcbd)
 
+![Male and female connector](https://github.com/user-attachments/assets/2955ec54-a926-4ace-ab27-a772406da562)
 
+![Male connector 1_2](https://github.com/user-attachments/assets/29028ca4-8a4e-41e0-aa86-9a4431f15d19)
 
+![Female connector 1_2](https://github.com/user-attachments/assets/5c9419e9-f503-4bfb-81bd-7c4902ae1ef1)
+
+![GPIB cable type 2](https://github.com/user-attachments/assets/3256a866-6337-4bd6-9973-390df68d3504)
+
+![daisy connection](https://github.com/user-attachments/assets/6b717faa-c561-467e-89d4-997a50baf2d3)
 
 
 * Power cable
