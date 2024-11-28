@@ -11,15 +11,23 @@ In case of error or malfunction, you can find a troubleshooting list with every 
 ## Instrumentation
 The LabVIEW version is the 2020 one, but ot all drivers are available for that version. In that case, the optimal controller version is the latest one before 2020.
 The instruments set consist of: 
-* KEITHLEY 6487 PICOAMMETER/VOLTAGE SOURCE
-* KEITHLEY 2470 SourceMeter
-* KEYSIGHT E4980AL LCR Meter 20Hz-300KHz
+* **KEITHLEY 6487 PICOAMMETER/VOLTAGE SOURCE**
+* **KEITHLEY 2470 SourceMeter**
+* **KEYSIGHT E4980AL LCR Meter 20Hz-300KHz**
 
 [Here](https://github.com/almanzam218/SensorTest_CALICE_6in_256ch/wiki/Instrumentation-drivers) every driver used for instrumentation.
 
 ## Cable connection
 
-To control the LabVIEW program it is important to link
+To control the LabVIEW program, it is important to link correctly every section. There are different cable in our set up:
+* **IEEE-488 GPIB** to connect the instrumentation between them and the PC.
+* **Power cable** to make the instrumentation and the PC work.
+* **USB Port** to connect the Probe Station and the PC.
+* **BNC cable** from BNC to BNC, used for the connection between the Probe Station and 
+
+[Here](https://github.com/almanzam218/SensorTest_CALICE_6in_256ch/wiki/Cable-connection) the steps to follow for a well done connection.
+
+## Hardware
 
   
 
