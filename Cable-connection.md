@@ -1,6 +1,6 @@
 This page consists of a sequence of images with the proper cable connection between the instrumentation, the PC and the Probe Station.
 
-* IEEE-488 GPIB ********falta poner las conexiones a la instrumentacion****
+* **IEEE-488 GPIB** ********falta poner las conexiones a la instrumentacion****
 
 ![GPIB cable type 1](https://github.com/user-attachments/assets/c61f2ec1-035a-4832-843c-044139d6ad4b)
 
@@ -19,14 +19,14 @@ This page consists of a sequence of images with the proper cable connection betw
 ![daisy connection](https://github.com/user-attachments/assets/6b717faa-c561-467e-89d4-997a50baf2d3)
 
 
-* Power cable
+* **Power cable**
 
 ![Power cable](https://github.com/user-attachments/assets/e0408d38-ceef-4b64-8840-651488c35fbf)
 
 Every instrument and the PC need to be powered in order to work.
 
 
-* USB 
+* **USB** 
 
 ![USB A-type to B-type](https://github.com/user-attachments/assets/e444b1e2-4d9d-430a-9aaa-ecf7f090065e)
 
@@ -37,7 +37,7 @@ Every instrument and the PC need to be powered in order to work.
 The A-type part is connected to any of the PC A-type ports.
 
 
-* BNC cable
+* **BNC cable**
 
 ![BNC cable](https://github.com/user-attachments/assets/a15fbd7e-a82c-4055-ad6e-9cd8aadd2580)
 
