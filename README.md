@@ -22,7 +22,7 @@ The instruments set consist of:
 To control the LabVIEW program, it is important to link correctly every section. There are different cable in our set up:
 * **IEEE-488 GPIB** to connect the instrumentation between them and the PC.
 * **Power cable** to make the instrumentation and the PC work.
-* **USB Port** to connect the Probe Station and the PC.
+* **USB** to connect the Probe Station and the PC.
 * **BNC cable** from BNC to BNC, used for the connection between the Probe Station and 
 
 [Here](https://github.com/almanzam218/SensorTest_CALICE_6in_256ch/wiki/Cable-connection) the steps to follow for a well done connection.
