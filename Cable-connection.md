@@ -9,6 +9,7 @@ Foto
 
 Foto
 
+Every instrument and the PC need to be powered in order to work.
 
 * USB 
 
@@ -18,4 +19,12 @@ Foto
 * BNC cable
 
 Foto
+
+The Probe Station has 6 BNC ports
+
+
+
+
+
+
 
