@@ -11,7 +11,6 @@ You can download the drivers used.
 
 * KEYSIGHT E4980AL LCR Meter 20Hz-300KHz → 
 
-
 ![KEYSIGHT E4980AL LCR Meter 20Hz-300KHz](https://github.com/user-attachments/assets/4201a658-e798-4b47-9a24-555f519e6e86)
 
 
