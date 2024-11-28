@@ -21,19 +21,29 @@ This page consists of a sequence of images with the proper cable connection betw
 
 * Power cable
 
-Foto
-
+![Power cable](https://github.com/user-attachments/assets/e0408d38-ceef-4b64-8840-651488c35fbf)
 
 Every instrument and the PC need to be powered in order to work.
 
+
 * USB 
 
-Foto
+![USB A-type to B-type](https://github.com/user-attachments/assets/e444b1e2-4d9d-430a-9aaa-ecf7f090065e)
+
+![USB B-type port](https://github.com/user-attachments/assets/acb77b7a-70f2-4206-b450-012dcfa4e29e)
+
+![USB B-type port connected](https://github.com/user-attachments/assets/cf4800c1-78ec-48d3-a855-db2a3f9079be)
+
+The A-type part is connected to any of the PC A-type ports.
 
 
 * BNC cable
 
-Foto
+![BNC cable](https://github.com/user-attachments/assets/a15fbd7e-a82c-4055-ad6e-9cd8aadd2580)
+
+![BNC cable connectors](https://github.com/user-attachments/assets/301058f5-0c96-439a-8c55-9fe1387718db)
+
+![Probe Station BNC ports](https://github.com/user-attachments/assets/b44e92a9-8cee-477b-a3e9-ca37937c5661)
 
 The Probe Station has 6 BNC ports
 
