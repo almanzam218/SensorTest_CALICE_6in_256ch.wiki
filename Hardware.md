@@ -1,1 +1,1 @@
-Various elements have been added to the probe station.
+Various elements have been added to the Probe Station.
