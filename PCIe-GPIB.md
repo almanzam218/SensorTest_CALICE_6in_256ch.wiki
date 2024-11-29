@@ -15,6 +15,7 @@ Follow the next steps:
   * Remove the PC cover and find the PCIe slots.
   * The card can be plugged in a x4 or x8 slots too.
   * Replace the standard profile bracket with the low profile bracket.
+  * Plug the card.
   * Put the PC cover.
 
 ![image](https://github.com/user-attachments/assets/0a0ac030-5887-4c0f-9bee-cc3f8444acfa)
