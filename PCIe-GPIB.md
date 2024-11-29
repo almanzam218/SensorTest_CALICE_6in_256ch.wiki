@@ -17,6 +17,19 @@ Follow the next steps:
   * Replace the standard profile bracket with the low profile bracket.
   * Put the PC cover.
 
+![image](https://github.com/user-attachments/assets/0a0ac030-5887-4c0f-9bee-cc3f8444acfa)
+
+![image](https://github.com/user-attachments/assets/0addd022-c7af-4d5f-8dd0-236e89244558)
+
+![image](https://github.com/user-attachments/assets/c87d757f-4808-427a-904d-8ffacf67a1df)
+
+
 * Connect the GPIB Instruments
 
   Check the cable connection [here](https://github.com/almanzam218/SensorTest_CALICE_6in_256ch/wiki/Cable-connection)
+
+* Run the LabVIEW programm and confirm that it recognizes every instrument.
+
+
+
+
