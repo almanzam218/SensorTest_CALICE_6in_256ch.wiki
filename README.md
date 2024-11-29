@@ -48,6 +48,7 @@ Errores dentro del programa
 ## PCIe-GPIB card instalation
 
 The 82351B is the selected one to allow the PC to communicate with the measurement and test instruments that use GPIB. The instruments used have a GPIB port, so the 82351B card is needed to enable the PC to communicate with them. Specifically, this card converts the computer's PCI Express bus into a GPIB controller.
+
 [Here](https://github.com/almanzam218/SensorTest_CALICE_6in_256ch/wiki/PCIe-GPIB) are the instructions for a correct instalation.
 
 
