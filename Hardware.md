@@ -20,6 +20,7 @@ The Probe Station is the combination of different electronical and mechanical pa
 
 ![IMG_20241118_123946](https://github.com/user-attachments/assets/a73d6b2d-02a9-4f79-8cb5-db7c86274a99)
 
+[Here](file:///E:/Para%20Roberto/PSCALICE_00000_V1.PDF) for every part name.
 
 ### Electronical components
   
