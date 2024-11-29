@@ -55,6 +55,19 @@ The Probe Station is the combination of different electronical and mechanical pa
 
 ![IMG_20240529_153245](https://github.com/user-attachments/assets/889f1c83-9cb8-4e1e-aebb-c54d787715b6)
 
+![IMG_20241007_122947](https://github.com/user-attachments/assets/c7dce90a-55cd-48db-9c05-aba855bdd7e6)
+
+![IMG_20241007_123433](https://github.com/user-attachments/assets/2ee5c33f-ca1a-491b-9dfa-dd9e267bf53d)
+
+![IMG_20241007_123448](https://github.com/user-attachments/assets/ca2070ab-026d-4385-be8d-ec79adee96fa)
+
+![IMG_20241119_111501](https://github.com/user-attachments/assets/53294a7e-7222-4b8e-aaa3-6561be5187b4)
+
+![IMG_20241119_111506](https://github.com/user-attachments/assets/a5716c6c-a5ab-45ca-b96d-eff3a9ff1873)
+
+![IMG_20241119_111513](https://github.com/user-attachments/assets/149b24b4-9c7a-4347-839d-73afcc46badd)
+
+![IMG_20240717_093556](https://github.com/user-attachments/assets/c8364231-8368-4710-81b7-0b2b5d8871cd)
 
 
   Lo de subir y bajar, la manivela, la boquilla para nitrogeno, lo de arriba blanco, lo de poner los sensores,
