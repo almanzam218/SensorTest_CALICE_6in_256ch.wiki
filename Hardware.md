@@ -21,7 +21,7 @@ The Probe Station is the combination of different electronical and mechanical pa
 ![IMG_20241118_123946](https://github.com/user-attachments/assets/a73d6b2d-02a9-4f79-8cb5-db7c86274a99)
 
 
-### Electronical elements
+### Electronical components
   
 ![IMG_20240621_083357](https://github.com/user-attachments/assets/37fa5091-0082-41d6-90f2-faea316ca7e9)
 
@@ -34,7 +34,7 @@ The Probe Station is the combination of different electronical and mechanical pa
 ![IMG_20240621_083438](https://github.com/user-attachments/assets/ab510b69-245f-4002-b1c8-44e4d49089a6)
  
 
-### Mechanical components
+### Mechanical elements
 
 ![IMG_20240904_131421](https://github.com/user-attachments/assets/e6307435-faeb-4cff-a719-bbd3a2949dc5)
 
