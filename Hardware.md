@@ -36,7 +36,11 @@ The Probe Station is the combination of different electronical and mechanical pa
 
 ![image](https://github.com/user-attachments/assets/95169507-6d85-4edd-95aa-08648cdc3928)
 
-This is the 16x16 sensor, the center must be in the correct position for, with the microscope installed the operator can check it.
+This is the 16x16 sensor, the center must be calibrated with the chuck for the correct operation, with the microscope installed the operator can check it.
+
+Blue area is inner PIXEL.
+
+Green area is outer PIXEL.
  
 
 ### Mechanical elements
