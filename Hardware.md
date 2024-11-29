@@ -33,6 +33,28 @@ The Probe Station is the combination of different electronical and mechanical pa
 
 ![IMG_20240904_131421](https://github.com/user-attachments/assets/e6307435-faeb-4cff-a719-bbd3a2949dc5)
 
+![IMG_20240529_153210](https://github.com/user-attachments/assets/c4b9683f-b630-4a24-bfff-901fb1bd62e8)
+
+![IMG_20240529_153213](https://github.com/user-attachments/assets/14d8ddda-6eb0-451e-8745-b03192eb62bb)
+
+![IMG_20240529_153216](https://github.com/user-attachments/assets/6012d6a9-2120-4255-819a-3ec39465d69d)
+
+![IMG_20240529_153219](https://github.com/user-attachments/assets/146d8434-a9c7-46e5-b8dd-1b442eead4dd)
+
+![IMG_20240529_153222](https://github.com/user-attachments/assets/a8cfb1a7-7ece-4c33-abe4-7d004c486ade)
+
+![IMG_20240529_153228](https://github.com/user-attachments/assets/4dd2c7e8-d641-4327-8ce2-44dc3e8887bd)
+
+![IMG_20240529_153229](https://github.com/user-attachments/assets/4d22a749-bdc6-4cac-bc88-932fe3878bf7)
+
+![IMG_20240529_153231](https://github.com/user-attachments/assets/ba4d9ba7-497f-4344-9ead-a59a90d19368)
+
+![IMG_20240529_153237](https://github.com/user-attachments/assets/890f8bba-4f4f-4040-b911-31bc208c4077)
+
+![IMG_20240529_153240](https://github.com/user-attachments/assets/76016c11-3cc6-4e6f-98b0-43d84b1c69ab)
+
+![IMG_20240529_153245](https://github.com/user-attachments/assets/889f1c83-9cb8-4e1e-aebb-c54d787715b6)
+
 
 
   Lo de subir y bajar, la manivela, la boquilla para nitrogeno, lo de arriba blanco, lo de poner los sensores,
