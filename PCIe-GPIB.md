@@ -8,7 +8,7 @@ Follow the next steps:
   * Quick Start Poster.
   * DVD with Keysight IO Libraries Suite.
 
-* Instal the Keysight IO Libraries Suite, insert the DVD click on it, after the libraries are installed, there should be the IO icon on the Windows taskbar notification area. On the Keysight web you can also find the libraries.
+* Install the Keysight IO Libraries Suite, insert the DVD click on it, after the libraries are installed, there should be the IO icon on the Windows taskbar notification area. On the Keysight website you can also find the libraries.
 
 * Install the card in the PC
   * Turn off the PC.
