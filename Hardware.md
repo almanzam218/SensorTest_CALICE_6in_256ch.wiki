@@ -33,6 +33,10 @@ The Probe Station is the combination of different electronical and mechanical pa
 ![IMG_20240621_083433](https://github.com/user-attachments/assets/0371c8de-8dab-4bea-b096-4c238c8b0aa1)
 
 ![IMG_20240621_083438](https://github.com/user-attachments/assets/ab510b69-245f-4002-b1c8-44e4d49089a6)
+
+![image](https://github.com/user-attachments/assets/95169507-6d85-4edd-95aa-08648cdc3928)
+
+This is the 16x16 sensor, the center must be in the correct position for, with the microscope installed the operator can check it.
  
 
 ### Mechanical elements
