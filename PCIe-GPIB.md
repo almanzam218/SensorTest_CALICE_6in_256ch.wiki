@@ -17,3 +17,6 @@ Follow the next steps:
   * Replace the standard profile bracket with the low profile bracket.
   * Put the PC cover.
 
+* Connect the GPIB Instruments
+
+  Check the cable connection [here](https://github.com/almanzam218/SensorTest_CALICE_6in_256ch/wiki/Cable-connection)
