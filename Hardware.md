@@ -29,7 +29,11 @@ The Probe Station is the combination of different electronical and mechanical pa
 ![IMG_20240621_083438](https://github.com/user-attachments/assets/ab510b69-245f-4002-b1c8-44e4d49089a6)
  
 
-* Mechanical components
+### Mechanical components
+
+![IMG_20240904_131421](https://github.com/user-attachments/assets/e6307435-faeb-4cff-a719-bbd3a2949dc5)
+
+
 
   Lo de subir y bajar, la manivela, la boquilla para nitrogeno, lo de arriba blanco, lo de poner los sensores,
 
