@@ -37,13 +37,13 @@ The Probe Station is not only an electronical device, it needs a solid and sturd
 
 ## Troubleshooting
 
-Errores de instrumentacion
+Errores de instrumentacion (poner manual errores?)
 
-Error de desconectar USB
+Error de desconectar USB (Error 1?)
 
-Error del interlock
+Error del interlock (interlock se activa o desactiva en el programa)
 
-Errores dentro del programa
+Errores dentro del programa (módulos de conversión, VISA, ...)
 
 ## PCIe-GPIB card instalation
 
