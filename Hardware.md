@@ -45,7 +45,11 @@ Green area is outer PIXEL.
 
 ### Mechanical elements
 
+Bottom plate:
+
 ![IMG_20240904_131421](https://github.com/user-attachments/assets/e6307435-faeb-4cff-a719-bbd3a2949dc5)
+
+MPI chuck:
 
 ![IMG_20240529_153210](https://github.com/user-attachments/assets/c4b9683f-b630-4a24-bfff-901fb1bd62e8)
 
@@ -77,7 +81,11 @@ Green area is outer PIXEL.
 
 ![IMG_20241119_111501](https://github.com/user-attachments/assets/53294a7e-7222-4b8e-aaa3-6561be5187b4)
 
+N2 blower and nozzle adapter:
+
 ![IMG_20241119_111506](https://github.com/user-attachments/assets/a5716c6c-a5ab-45ca-b96d-eff3a9ff1873)
+
+Nozzle:
 
 ![IMG_20241119_111513](https://github.com/user-attachments/assets/149b24b4-9c7a-4347-839d-73afcc46badd)
 
