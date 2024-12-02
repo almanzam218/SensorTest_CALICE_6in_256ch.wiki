@@ -18,6 +18,8 @@ Type 1 cable (2 different connectors):
 
 ![Female connector 1_2](https://github.com/user-attachments/assets/5c9419e9-f503-4bfb-81bd-7c4902ae1ef1)
 
+Type 2 cable (both same connectors):
+
 ![GPIB cable type 2](https://github.com/user-attachments/assets/3256a866-6337-4bd6-9973-390df68d3504)
 
 ![daisy connection](https://github.com/user-attachments/assets/6b717faa-c561-467e-89d4-997a50baf2d3)
