@@ -35,7 +35,7 @@ The Probe Station is not only an electronical device, it needs a solid and sturd
 
 [Here](https://github.com/almanzam218/SensorTest_CALICE_6in_256ch/wiki/Hardware) every Probe Station's structural element.
 
-## Troubleshooting
+## Troubleshooting (Todavia en proceso)
 
 Errores de instrumentacion (poner manual errores?)
 
