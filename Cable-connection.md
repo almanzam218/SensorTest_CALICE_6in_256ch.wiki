@@ -22,6 +22,8 @@ Type 2 cable (both same connectors):
 
 ![GPIB cable type 2](https://github.com/user-attachments/assets/3256a866-6337-4bd6-9973-390df68d3504)
 
+From I1 to I2 connection.
+
 ![daisy connection](https://github.com/user-attachments/assets/6b717faa-c561-467e-89d4-997a50baf2d3)
 
 
@@ -33,6 +35,8 @@ Every instrument and the PC need to be powered in order to work.
 
 
 * **USB** 
+
+To power the Probe Station.
 
 ![USB A-type to B-type](https://github.com/user-attachments/assets/e444b1e2-4d9d-430a-9aaa-ecf7f090065e)
 
