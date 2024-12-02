@@ -10,7 +10,7 @@ You can download the drivers used.
 ![KEITHLEY 2470 SourceMeter](https://github.com/user-attachments/assets/5cb91511-5492-40d3-b51a-8959f3e6df85)
 
 
-* KEYSIGHT E4980AL LCR Meter 20Hz-300KHz → 
+* KEYSIGHT E4980AL LCR Meter 20Hz-300KHz → Comprobar version
 
 ![KEYSIGHT E4980AL LCR Meter 20Hz-300KHz](https://github.com/user-attachments/assets/4201a658-e798-4b47-9a24-555f519e6e86)
 
