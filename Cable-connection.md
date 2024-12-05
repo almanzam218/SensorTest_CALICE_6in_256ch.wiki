@@ -2,7 +2,7 @@ This page consists of a sequence of images with the proper cable connection betw
 
 * **IEEE-488 GPIB** #####falta poner las conexiones a la instrumentacion, esperaremos#####
 
-There are two different types of cable, the first one is used for the begining and the end of the connection (from the PC to I1 and from I2 to I3). The other type is for the connection between the instrumentation (from I1 to I2). The connectors are called normal or inline, the normal is when it has a male on the right and a female on the left and vice versa in both connectors. The inline is when one connector is male and female but the other is only male.
+There are two different cable types, the first one is used for the begining and the end of the connection (from the PC to I1 and from I2 to I3). The other type is for the connection between the instrumentation (from I1 to I2). The connectors are called normal or inline, the normal is when it has a male on the right and a female on the left and vice versa in both connectors. The inline are when one connector is male and female but the other is only male.
 
 Type 1 cable (2 different connectors):
 
