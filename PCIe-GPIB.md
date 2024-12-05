@@ -8,12 +8,12 @@ Follow the next steps:
   * Quick Start Poster.
   * DVD with Keysight IO Libraries Suite.
 
-* Install the Keysight IO Libraries Suite, insert the DVD click on it, after the libraries are installed, there should be the IO icon on the Windows taskbar notification area. On the Keysight website you can also find the libraries.
+* Install the Keysight IO Libraries Suite, insert the DVD and click on it, after the libraries are installed there should be an IO icon on the Windows taskbar notification area. On the Keysight website you can also find the libraries.
 
 * Install the card in the PC
   * Turn off the PC.
   * Remove the PC cover and find the PCIe slots.
-  * The card can be plugged in a x4 or x8 slots too.
+  * The card can be plugged in a x4 or x8 slot too.
   * Replace the standard profile bracket with the low profile bracket.
   * Plug the card.
   * Put the PC cover.
