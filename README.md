@@ -52,14 +52,3 @@ The 82351B is the selected one to allow the PC to communicate with the measureme
 [Here](https://github.com/almanzam218/SensorTest_CALICE_6in_256ch/wiki/PCIe-GPIB) are the instructions for a correct instalation.
 
 
-
-
-
-
-
-
-
-
-
-
-
