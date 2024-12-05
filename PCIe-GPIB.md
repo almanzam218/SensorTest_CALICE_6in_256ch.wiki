@@ -32,5 +32,5 @@ Follow the next steps:
 * Run the LabVIEW programm and confirm that it recognizes every instrument.
 
 ------Preguntar------
-
+abrir interfaz, y ahi vees la conexion, refrescas ye te sale 
 
