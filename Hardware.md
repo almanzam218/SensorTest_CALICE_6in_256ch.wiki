@@ -90,11 +90,3 @@ Nozzle:
 ![IMG_20241119_111513](https://github.com/user-attachments/assets/149b24b4-9c7a-4347-839d-73afcc46badd)
 
 ![IMG_20240717_093556](https://github.com/user-attachments/assets/c8364231-8368-4710-81b7-0b2b5d8871cd)
-
-
-  Lo de subir y bajar, la manivela, la boquilla para nitrogeno, lo de arriba blanco, lo de poner los sensores,
-
-  *****Donde se pone el baby sensor?
-
-  *****La estructura que hace el vacío?
-
