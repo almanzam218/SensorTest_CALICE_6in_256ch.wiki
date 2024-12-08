@@ -25,12 +25,13 @@ Follow the next steps:
 ![image](https://github.com/user-attachments/assets/c87d757f-4808-427a-904d-8ffacf67a1df)
 
 
-* Connect the GPIB Instruments
+* Connect the GPIB Instruments.
 
   Check the cable connection [here](https://github.com/almanzam218/SensorTest_CALICE_6in_256ch/wiki/Cable-connection)
 
-* Run the LabVIEW programm and confirm that it recognizes every instrument.
+* Go to the taskbar notification area and click on the IO icon.
 
-------Preguntar------
-abrir interfaz, y ahi vees la conexion, refrescas ye te sale 
+* The interface will open and there you can see the connection between the instrumentation.
+
+* Refresh to check that every instrument is recognized. 
 
