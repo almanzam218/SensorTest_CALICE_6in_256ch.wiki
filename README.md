@@ -16,6 +16,7 @@ The instruments set consist of:
 * **KEITHLEY 6487 PICOAMMETER/VOLTAGE SOURCE**
 * **KEITHLEY 2470 SourceMeter**
 * **KEYSIGHT E4980AL LCR Meter 20Hz-300KHz**
+* **KEITHLEY 6482 DUAL-CHANNEL PICOAMMETER/VOLTAGE SOURCE**
 
 [Here](https://github.com/almanzam218/SensorTest_CALICE_6in_256ch/wiki/Instrumentation-drivers) every driver used for instrumentation.
 
