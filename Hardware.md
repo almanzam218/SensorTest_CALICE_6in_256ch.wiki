@@ -1,4 +1,4 @@
-The Probe Station is the combination of different electronical and mechanical parts that form the entire Probe Station structure.
+The Probe Station is the combination of different electronic and mechanical parts that form the entire Probe Station structure.
 
 ## Probe Station structure
 
@@ -22,7 +22,7 @@ The Probe Station is the combination of different electronical and mechanical pa
 
 [Here](https://github.com/user-attachments/files/17957407/PSCALICE_00000_V1.PDF) for every part name.
 
-### Electronical components
+### Electronic components
   
 ![IMG_20240621_083357](https://github.com/user-attachments/assets/37fa5091-0082-41d6-90f2-faea316ca7e9)
 
