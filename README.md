@@ -31,7 +31,7 @@ To control the LabVIEW program, it is important to link correctly every section.
 
 ## Hardware
 
-The Probe Station is not only an electronical device, it needs a solid and sturdy structure for the optimal performance and user comfort. Various elements have been added to complete the Probe Station structure.
+The Probe Station is not only an electronic device, it needs a solid and sturdy structure for the optimal performance and user comfort. Various elements have been added to complete the Probe Station structure.
 
 [Here](https://github.com/almanzam218/SensorTest_CALICE_6in_256ch/wiki/Hardware) every Probe Station's structural element.
 
