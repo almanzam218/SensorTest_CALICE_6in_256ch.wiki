@@ -15,9 +15,9 @@ You can download the drivers used.
 ![KEYSIGHT E4980AL LCR Meter 20Hz-300KHz](https://github.com/user-attachments/assets/4201a658-e798-4b47-9a24-555f519e6e86)
 
 
-* KEITHLEY 6482 DUAL-CHANNEL PICOAMMETER/VOLTAGE SOURCE
+* KEITHLEY 6482 DUAL-CHANNEL PICOAMMETER/VOLTAGE SOURCE → Es el mismo?
 
-Es el mismo?
+![6482_KEITHLEY](https://github.com/user-attachments/assets/9a2e2692-212c-4e15-aa35-af4c16ca805e)
   
 
 
