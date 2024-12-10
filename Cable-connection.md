@@ -57,7 +57,7 @@ The A-type part is connected to any of the PC A-type ports.
 
 The Probe Station has 6 BNC ports
 
-Falta la conexion de los BNC a la probe station 
+
 
 
 
