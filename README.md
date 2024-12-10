@@ -36,15 +36,18 @@ The Probe Station is not only an electronic device, it needs a solid and sturdy 
 
 [Here](https://github.com/almanzam218/SensorTest_CALICE_6in_256ch/wiki/Hardware) every Probe Station's structural element.
 
-## Troubleshooting (Todavia en proceso)
+## Troubleshooting 
 
-Errores de instrumentacion (poner manual errores?) Error 140, 802
+Error 140:
 
-Error de desconectar USB (Error 1?, error de no haber conectado la instrumentacion)
+Error 802: 
 
-Error del interlock (interlock se activa o desactiva en el programa)
+Error 1: Disconnect the probe Station power cable (USB) and connect again in the same place.
 
-Errores dentro del programa (diagrama de bloques de conversión, VISA write, ...)
+Warning 5074: Output voltage limited by interlock → Disable interlock in the LabVIEW program's main menu.
+
+Warning 5079: Consider using the rear triaxial connectors for better low-current measurements.
+
 
 ## PCIe-GPIB card instalation
 
