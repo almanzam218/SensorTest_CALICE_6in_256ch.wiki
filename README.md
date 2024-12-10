@@ -38,9 +38,9 @@ The Probe Station is not only an electronic device, it needs a solid and sturdy 
 
 ## Troubleshooting 
 
-Error 140:
+Error 802: Output voltage limited by interlock → Do not enable the LabVIEW program's interlock while the instrumentation's interlock is enabled too (check it)
 
-Error 802: 
+Error 1135: Parameter 1, Syntax error, expected name parameter → This could happen if you modify the value of the interlock in the LabVIEW program, to solve it you have to select "No value".
 
 Error 1: Disconnect the probe Station power cable (USB) and connect again in the same place.
 
@@ -48,6 +48,7 @@ Warning 5074: Output voltage limited by interlock → Disable interlock in the L
 
 Warning 5079: Consider using the rear triaxial connectors for better low-current measurements.
 
+This is not an error number, but notice that you are correctly using the front or rear connectors and if it is the same as the program has selected.
 
 ## PCIe-GPIB card instalation
 
