@@ -1,6 +1,6 @@
 This page consists of a sequence of images with the proper cable connection between the instrumentation, the PC and the Probe Station.
 
-* **IEEE-488 GPIB** #####falta poner las conexiones a la instrumentacion, esperaremos#####
+* **IEEE-488 GPIB** 
 
 There are two different cable types, the first one is used for the begining and the end of the connection (from the PC to I1 and from I2 to I3). The other type is for the connection between the instrumentation (from I1 to I2). The connectors are called normal or inline, the normal is when it has a male on the right and a female on the left and vice versa in both connectors. The inline are when one connector is male and female but the other is only male.
 
