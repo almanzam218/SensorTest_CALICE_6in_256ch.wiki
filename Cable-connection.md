@@ -75,17 +75,42 @@ The connection is made in the rear panel (input channel 1):
 
 ![image](https://github.com/user-attachments/assets/632b10e9-b821-4b08-9473-574f18017909)
 
-Now we have the connection to the LCR Meter
+Now we have the connection to the KEYSIGHT E4980AL LCR Meter 20Hz-300KHz:
+
+![image](https://github.com/user-attachments/assets/7a211a4e-80a1-42b9-be5a-45fe6e7ec5f7)
+
+The 4 BNC cables called LC, LP, HP, HC are connected to the LCR Meter, the cable name must match with the connector.
+
+Finally, there is a cable called voltmeter that makes the connection between the probe station and the dut (caja??):
+
+![dut](https://github.com/user-attachments/assets/3be3d984-bbb6-4ea1-8e0a-5f0f68c7f9aa)
+
+We also have other connections:
+
+The "caja"? has an other 4 connections:
+
+![image](https://github.com/user-attachments/assets/18f068ab-54ea-438c-a1de-b47f6015450c)
+
+The current reading is made with the KEITHLEY 6482 DUAL-CHANNEL PICOAMMETER/VOLTAGE SOURCE rear panel (input channel 2):
+
+![image](https://github.com/user-attachments/assets/a61b3d49-4335-4114-9128-148601f3f7fa)
+
+Very close to the reading current cable we can see a banana cable that makes the grounding connection (poner foto de la caja por dentro), it makes the connection between the caja?? and the LCR Meter ground (front panel) which is then connected to the KEITHLEY 6487 PICOAMMETER/VOLTAGE SOURCE ground (rear panel).
+
+![image](https://github.com/user-attachments/assets/680ab6d8-f069-43e2-bf2a-f56ff6d4cd64)
+
+![6487 rear panel ground](https://github.com/user-attachments/assets/0b1a5bf7-eef5-4682-aac6-88068ba227d2)
+
+There is also a very small cable connected with the caja?? banana cable, this is the main grounding cable that must be connected to a real ground??
+
+![image](https://github.com/user-attachments/assets/949716f0-6aad-48c3-921d-2e4d42f59905)
 
 
+Finally, the caja?? 's last connection is called source, we connect it to the KEITHLEY 6487 PICOAMMETER/VOLTAGE SOURCE:
 
-HP, LP, HC and LC go to the LCR meter
+![image](https://github.com/user-attachments/assets/0822b1fd-b8b3-4f34-bd96-c42e949aa473)
 
-Voltmtr
-
-Ampmtr
-
-
+![image](https://github.com/user-attachments/assets/a2255f8c-d2ad-443d-9c24-74ce46aa2bc5)
 
 
 
