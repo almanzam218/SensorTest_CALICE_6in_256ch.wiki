@@ -57,6 +57,28 @@ The A-type part is connected to any of the PC A-type ports.
 
 The Probe Station has 6 BNC ports
 
+![Probe Station BNC ports name](https://github.com/user-attachments/assets/1df91f93-3b61-468f-bda5-fca674d171cf)
+
+The first one is called ampmeter, it makes the connection between the Probe Station and the 6482 thanks to an adapter from BNC to triaxial: 
+
+![BNC adapter](https://github.com/user-attachments/assets/3ed0ab12-b79e-4f90-ab99-05343a6b4548)
+
+Triaxial connection:
+
+![triaxial](https://github.com/user-attachments/assets/256a5885-e3a0-4a1f-bab2-1c39fe227e0c)
+
+Coaxial connection (BNC):
+
+![coaxcial](https://github.com/user-attachments/assets/0879aced-aac6-4953-b75e-f215cd6a9f65)
+
+The connection is made in the rear panel (input channel 1):
+
+![image](https://github.com/user-attachments/assets/632b10e9-b821-4b08-9473-574f18017909)
+
+Now we have the connection to the LCR Meter
+
+
+
 HP, LP, HC and LC go to the LCR meter
 
 Voltmtr
