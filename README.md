@@ -56,4 +56,6 @@ The 82351B is the selected one to allow the PC to communicate with the measureme
 
 [Here](https://github.com/almanzam218/SensorTest_CALICE_6in_256ch/wiki/PCIe-GPIB) are the instructions for a correct instalation.
 
+## Microcontroller configuration
 
+The IC75 is a Low-power, high-performance 8/16-bit AVR® microcontroller, in orden to the Probe Station to work it is needed to program it.
