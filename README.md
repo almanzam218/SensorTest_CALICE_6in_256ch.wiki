@@ -58,4 +58,6 @@ The 82351B is the selected one to allow the PC to communicate with the measureme
 
 ## Microcontroller configuration
 
-The IC75 is a Low-power, high-performance 8/16-bit AVR® microcontroller, in orden to the Probe Station to work it is needed to program it.
+The IC75 is a Low-power, high-performance 8/16-bit AVR® microcontroller, in order for the Probe Station to work, it needs to be programmed.
+
+[Here](https://github.com/almanzam218/SensorTest_CALICE_6in_256ch/wiki/Microcontroller-programming) are the steps to follow to do a correct programming.
