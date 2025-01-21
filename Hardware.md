@@ -90,3 +90,15 @@ Nozzle:
 ![IMG_20241119_111513](https://github.com/user-attachments/assets/149b24b4-9c7a-4347-839d-73afcc46badd)
 
 ![IMG_20240717_093556](https://github.com/user-attachments/assets/c8364231-8368-4710-81b7-0b2b5d8871cd)
+
+Nombre de la pieza:
+
+That piece serves two functions:
+Providing rigidity to the pin area assembly by connecting it to the upper PCB, reducing the cantilever effect and adjusting the separation between both PCBs to ensure parallelism with the chuck.
+
+![image](https://github.com/user-attachments/assets/31e76570-c010-49c2-9004-3321dca127b0)
+
+![image](https://github.com/user-attachments/assets/eaf2cb0a-1822-4937-8286-a6f9f2f34488)
+
+![image](https://github.com/user-attachments/assets/451ccc22-662d-4aa7-880d-3f1497431bcf)
+
