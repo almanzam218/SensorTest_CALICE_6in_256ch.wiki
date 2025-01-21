@@ -114,3 +114,4 @@ Finally, the distribution box's last connection is called source, we connect it 
 
 ![image](https://github.com/user-attachments/assets/a2255f8c-d2ad-443d-9c24-74ce46aa2bc5)
 
+Note: We are now not using the 6487, so we don't need to put grounding there. Only using 3 instruments.
