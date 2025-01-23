@@ -50,9 +50,11 @@ Warning 5079: Consider using the rear triaxial connectors for better low-current
 
 This is not an error number, but notice that you are correctly using the front or rear connectors and if it is the same as the program has selected.
 
-## PCIe-GPIB card instalation
+## PCIe cards instalation
 
-The 82351B is the selected one to allow the PC to communicate with the measurement and test instruments that use GPIB. The instruments used have a GPIB port, so the 82351B card is needed to enable the PC to communicate with them. Specifically, this card converts the computer's PCI Express bus into a GPIB controller.
+* The 82351B is the selected one to allow the PC to communicate with the measurement and test instruments that use GPIB. The instruments used have a GPIB port, so the 82351B card is needed to enable the PC to communicate with them. Specifically, this card converts the computer's PCI Express bus into a GPIB controller.
+* There is also an other PCIe card installation needed to make a a connection with a local network, with this we can be able to open a remote-window from other computer outside the room so we can control it from outside. For example with the command xfreerdp from linux (with this command, we open a x-widnows and control the Windows PC). The Gigabit TG-3468 is the one selected.
+
 
 [Here](https://github.com/almanzam218/SensorTest_CALICE_6in_256ch/wiki/PCIe-GPIB) are the instructions for a correct instalation.
 
