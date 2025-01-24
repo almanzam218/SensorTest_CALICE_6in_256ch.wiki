@@ -42,7 +42,7 @@ Error 802: Output voltage limited by interlock → Do not enable the LabVIEW pro
 
 Error 1135: Parameter 1, Syntax error, expected name parameter → This could happen if you modify the value of the interlock in the LabVIEW program, to solve it you have to select "No value".
 
-Error 1: Disconnect the probe Station power cable (USB) and connect again in the same place.
+Error 1: Disconnect the probe Station power cable (USB) and connect again in the same place. If the error continues and you are doing the IV curve, try changing to IV curve, run it, and then change to CV curve again.
 
 Warning 5074: Output voltage limited by interlock → Disable interlock in the LabVIEW program's main menu.
 
