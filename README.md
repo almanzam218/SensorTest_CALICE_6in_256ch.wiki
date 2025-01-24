@@ -13,7 +13,7 @@ In case of error or malfunction, you can find a troubleshooting list with every 
 ## Instrumentation
 The LabVIEW version is the 2020 one, but not all drivers are available for that version. In that case, the optimal controller version is the latest one before 2020.
 The instruments set consist of: 
-* **KEITHLEY 6487 PICOAMMETER/VOLTAGE SOURCE**
+* **KEITHLEY 6487 PICOAMMETER/VOLTAGE SOURCE** **(NOT USING NOW)**
 * **KEITHLEY 2470 SourceMeter**
 * **KEYSIGHT E4980AL LCR Meter 20Hz-300KHz**
 * **KEITHLEY 6482 DUAL-CHANNEL PICOAMMETER/VOLTAGE SOURCE**
