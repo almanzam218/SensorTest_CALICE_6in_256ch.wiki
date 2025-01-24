@@ -70,8 +70,3 @@ Now, with the card installed follow the next steps:
 * Select Realtek PCIe GBE Family Controller, not the (windows) one.
 
 * Click next, finish and restart the pc.
-
-
-
-
-
