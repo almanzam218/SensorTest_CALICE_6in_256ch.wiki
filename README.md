@@ -48,7 +48,7 @@ Warning 5074: Output voltage limited by interlock → Disable interlock in the L
 
 Warning 5079: Consider using the rear triaxial connectors for better low-current measurements.
 
-This is not an error number, but notice that you are correctly using the front or rear connectors and if it is the same as the program has selected.
+This is not an error number, but notice if you are correctly using the front or rear connectors and if it is the same as the program has selected.
 
 ## PCIe cards instalation
 
