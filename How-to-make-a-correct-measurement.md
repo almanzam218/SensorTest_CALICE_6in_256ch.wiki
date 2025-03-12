@@ -47,6 +47,8 @@
 ![imagen](https://github.com/user-attachments/assets/3a73eff8-4649-42b1-9ef4-4feee904f999)
 
 
+![imagen](https://github.com/user-attachments/assets/e14f2294-30d5-486c-9e49-f8a5598c344d)
+
 
 
 
