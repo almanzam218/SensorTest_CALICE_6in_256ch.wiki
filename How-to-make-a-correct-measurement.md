@@ -1,15 +1,20 @@
-The LabView program is used to control input parameters and visualize the type of measurements we want to take. This short tutorial explains how to parameterize depending on our preferences.
+The LabView program is used to control input parameters and visualize the type of measurements we want to take. This short tutorial explains how to parameterize depending on our preferences. First, there is an explanation of every general aspect of the LabView program involved in the measurement progress. At the end of this page are provided the specific steps to take a measurement for one channel and one voltage compared to all channels and all voltages.
 
 To find the program we must open the .ivproj showed bellow, this is our program's operator screen.
 
-When we open the LabView program we see a we see a lot of data, options, and graphs distributed across a large screen. This is the Front Panel, and on top left 
+When we open the LabView program we see a we see a lot of data, options, and graphs distributed across a large screen. This is the Front Panel, and on top left we see some icons, but the important ones are the arrow and the red button.
 
 ![imagen](https://github.com/user-attachments/assets/2c337b79-1624-4abe-a172-22a477b07dca)
 
+Now there are 2 push buttons called Start and Abort, these are used to start and stop the measurement process. We also notice 4 counters:
+- Estimated remaining time until the process ends.
+- Elapsed time from the start to the end. 
+- Current source voltage is the voltage at which our sensor is being tested.
+- Current channel is the channel number of our sensor, we have 256 channels.
 
 ![imagen](https://github.com/user-attachments/assets/a7ec4d77-28fe-4cb4-a144-2e76aead9c35)
 
-
+The next part is where we choose 
 ![imagen](https://github.com/user-attachments/assets/35240530-2b2a-437e-b708-574cb381b314)
 
 
