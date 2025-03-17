@@ -1,4 +1,9 @@
-....
+The LabView program is used to control input parameters and visualize the type of measurements we want to take. This short tutorial explains how to parameterize depending on our preferences.
+
+To find the program we must open the .ivproj showed bellow, this is our program's operator screen.
+
+When we open the LabView program we see a we see a lot of data, options, and graphs distributed across a large screen. This is the Front Panel, and on top left 
+
 ![imagen](https://github.com/user-attachments/assets/2c337b79-1624-4abe-a172-22a477b07dca)
 
 
