@@ -28,9 +28,12 @@ The last part is the voltage at which the probe station will operate, if we are 
 Notice that you only need to set the voltages depending on the type of test you are going to perform (IV and CV if you are doing a CV+IV test, only IV if you are doing an IV test and only CV if you are doing a CV test. 
 Para el debug y el test contact solo era un voltage, no???
 
-
 ![imagen](https://github.com/user-attachments/assets/35240530-2b2a-437e-b708-574cb381b314)
 
+The book keeping options are the that help us to name the file we are going to save, the order in which it is going to be named is the next one:
+Sensor type ⮕ Identifier ⮕ Date ⮕ Test ⮕ Measurement type ⮕ Voltage imput.
+The measurement type means CV, IV, CV+IV, debug and test contact. (It was selected before)
+The Voltage imput means voltage file or custom voltage. (It was selected before)
 
 ![imagen](https://github.com/user-attachments/assets/c7df8743-c882-4220-a179-ba3b466d6e29)
 
