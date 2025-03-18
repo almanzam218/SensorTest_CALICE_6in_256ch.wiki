@@ -14,7 +14,20 @@ Now there are 2 push buttons called Start and Abort, these are used to start and
 
 ![imagen](https://github.com/user-attachments/assets/a7ec4d77-28fe-4cb4-a144-2e76aead9c35)
 
-The next part is where we choose 
+The next part is where we choose the different measurement settings, starting with the measurement type: CV, IV, CV+IV, debug and test contact. The first 3 options are the most important, if you want to do only an IV test ypuy will select the IV option. The debug is used for (poner aquí), and the test contact utility is to check that all the pins are making contact with the sensor.
+
+La polaridad???
+
+The display needle es usado???
+
+In the custom pads we need to put the numbers of the channels that we want to apper on the map, if we don't put any number it will make the map for every channel.
+
+The last part is the voltage at which the probe station will operate, if we are going to test only a few voltages we should use the custom voltage, but if we need to sweep through multiple voltages we should use the voltage file. Some examples:
+- Voltages: 1, 5, 25, 50, 100 ⮕ Custom voltage.
+- Voltages: From 1 to 100, 1 voltage step ⮕ Voltage file.
+Notice that you only need to set the voltages depending on the type of test you are going to perform (IV and CV if you are doing a CV+IV test, only IV if you are doing an IV test and only CV if you are doing a CV test. 
+Para el debug y el test contact solo era un voltage, no???
+
 
 ![imagen](https://github.com/user-attachments/assets/35240530-2b2a-437e-b708-574cb381b314)
 
