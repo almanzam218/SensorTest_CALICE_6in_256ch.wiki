@@ -32,6 +32,7 @@ Para el debug y el test contact solo era un voltage, no???
 
 The book keeping options are the that help us to name the file we are going to save, the order in which it is going to be named is the next one:
 Sensor type ⮕ Identifier ⮕ Date ⮕ Test ⮕ Measurement type ⮕ Voltage imput.
+
 The measurement type means CV, IV, CV+IV, debug and test contact. (It was selected before)
 The Voltage imput means voltage file or custom voltage. (It was selected before)
 
