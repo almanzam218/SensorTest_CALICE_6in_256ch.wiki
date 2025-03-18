@@ -38,6 +38,9 @@ The Voltage imput means voltage file or custom voltage. (It was selected before)
 
 ![imagen](https://github.com/user-attachments/assets/c7df8743-c882-4220-a179-ba3b466d6e29)
 
+This part was the last to implement. When we were doing long tests (From 1 to 200, 1 voltage steps), we noticed that the curves did not have the desired appearance for a few voltages starting from 100 volts, instead of following the curve, they became straight lines. So we tried to stop the program at 100 volts for 2 hours and the problem disappeared. Then, we concluded that maybe the program needed some stabilization for long tests. 
+
+Basically, there is a switch that allows the stabilization, and then we can put we voltage at which we are going to stabilize and the time that the program is going to be stopped. 
 
 ![imagen](https://github.com/user-attachments/assets/2eb8c5d4-a759-49dd-a9f9-625b570647e5)
 
