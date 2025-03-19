@@ -60,15 +60,13 @@ The VISA settings is where we choose the intrumentation that we are using, at th
 
 In this part we say where we want the data to be saved, also, if we want to save the plots and the hex map.
 
-![imagen](https://github.com/user-attachments/assets/f0a6e7dd-36c5-4dc9-aa8b-c8c942640ca1)
-
-The temperature 
-
 ![imagen](https://github.com/user-attachments/assets/96a10870-3ea3-489c-95e9-673195163bcd)
 
+The temperature and humidity are being measured in real-time, we have 2 temperatures and 2 humidities, (preguntar exactamente en que parte está cada una). In the image we can notice that there is section where humidity drops while temperature rises. This means these variables are inversely proportional, and if the clean room dehumidifier does not work properly, the temperature is affected.
 
 ![imagen](https://github.com/user-attachments/assets/4f421498-98ad-4a30-80e6-e0007d02a219)
 
+The following four images correspond to where the data is stored and what data is saved. If we want CV+IV curves, there will be more data.
 
 ![imagen](https://github.com/user-attachments/assets/43c9f1f2-57d9-40ba-b714-2922cb887d10)
 
@@ -81,6 +79,7 @@ The temperature
 
 ![imagen](https://github.com/user-attachments/assets/69214de4-f7e5-4e39-a0c8-b0dad8566cd9)
 
+Finally, we can observe the saved channel map. The first one corresponds to specific channels we selected in the custom pads section, while the second one includes all 256 sensor channels. To achieve this, we left custom pads empty, allowing the program to interpret it as applying to all channels.
 
 ![imagen](https://github.com/user-attachments/assets/3a73eff8-4649-42b1-9ef4-4feee904f999)
 
