@@ -1,4 +1,4 @@
-The LabView program is used to control input parameters and visualize the type of measurements we want to take. This short tutorial explains how to parameterize depending on our preferences. First, there is an explanation of every general aspect of the LabView program involved in the measurement progress. At the end of this page are provided the specific steps to take a measurement for one channel and one voltage compared to all channels and all voltages.
+The LabView program is used to control input parameters and visualize the type of measurements we want to take. This short tutorial explains how to parameterize depending on our preferences. First, there is an explanation of every general aspect of the LabView program involved in the measurement progress. At the end of this page (below the hex maps) are provided the specific steps to take a measurement for one channel and one voltage compared to all channels and all voltages.
 
 To find the program we must open the .ivproj showed bellow, this is our program's operator screen.
 
@@ -86,6 +86,7 @@ Finally, we can observe the saved channel map. The first one corresponds to spec
 
 ![imagen](https://github.com/user-attachments/assets/e14f2294-30d5-486c-9e49-f8a5598c344d)
 
+Now, a short tutorial on how to take a measurement of a single channel with a single voltage compared to all channels with multiple voltages.
 
 
 
