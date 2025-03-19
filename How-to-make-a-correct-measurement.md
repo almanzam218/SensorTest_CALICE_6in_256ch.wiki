@@ -42,20 +42,27 @@ This part was the last to implement. When we were doing long tests (From 1 to 20
 
 Basically, there is a switch that allows the stabilization, and then we can put we voltage at which we are going to stabilize and the time that the program is going to be stopped. 
 
+For example, if we allow the stabilization at 100 volts for 120 minutes (2 hours), the program will slowly ramp up voltage until it reaches 100 volts, it will stop there for 2 hours, then it will slowly ramp down voltage to 0 volts. This part is the one related to stabilization, when this finishes it starts again from 0 to the voltaje that we selected to do the test (not the stabilization) and we will see that now we don't have any problem at 100 volts.
+
 ![imagen](https://github.com/user-attachments/assets/2eb8c5d4-a759-49dd-a9f9-625b570647e5)
 
+The timing settings are used to set the time the program is going to wait between voltages or channels. The voltage delay is and the switch delay is???
 
 ![imagen](https://github.com/user-attachments/assets/47ca9cfc-4e93-4c49-9324-1ca8449be56d)
 
+Preguntar
 
 ![imagen](https://github.com/user-attachments/assets/6aa39f38-2ecc-4102-bef1-7a031bc34df2)
 
+The VISA settings is where we choose the intrumentation that we are using, at the bottom, under I/O, we need to enter the assigned name of the selected instrument, this can be seen on the I/O settings??
 
 ![imagen](https://github.com/user-attachments/assets/91b91653-8633-4cfb-82c7-1230d98ee196)
 
+In this part we say where we want the data to be saved, also, if we want to save the plots and the hex map.
 
 ![imagen](https://github.com/user-attachments/assets/f0a6e7dd-36c5-4dc9-aa8b-c8c942640ca1)
 
+The temperature 
 
 ![imagen](https://github.com/user-attachments/assets/96a10870-3ea3-489c-95e9-673195163bcd)
 
