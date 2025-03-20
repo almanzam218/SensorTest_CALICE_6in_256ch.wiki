@@ -86,7 +86,55 @@ Finally, we can observe the saved channel map. The first one corresponds to spec
 
 ![imagen](https://github.com/user-attachments/assets/e14f2294-30d5-486c-9e49-f8a5598c344d)
 
+
+***
+
 Now, a short tutorial on how to take a measurement of a single channel with a single voltage compared to all channels with multiple voltages.
+
+First of all, we must ensure that the sensor is in the correct position inside the probe station. To do this, we can use the microscope connected to the PC to check that the cross is centered. We also need to verify that all pins are making contact with the sensor. Then, using the I/O Port, we confirm that the instrumentation is being detected.
+
+Next, we open the LabView program (.ivproj), and we should see the screen we discussed earlier. We adjust the VISA settings so that it matches our instrumentation code. These steps are always the same, regardless of the type of measurement we are going to perform. 
+
+### Measurement of 1 Channel with 1 Voltage
+
+- Measurement Type, select the type of test to be performed.
+- Custom Pads, enter the desired channel (in this case, channel 65).
+- Custom Voltage, set the voltage value. If CV+IV is selected, enter the same voltage in both custom voltage fields.
+- Go to Bookkeeping Settings and fill it out according to the test, adding necessary comments for clarity.
+- Stabilization will not be used, as this is a short test.
+- At the top left, below Edit, click the white arrow pointing to the right.
+- Click the button with a green checkmark labeled START.
+
+The program will start running, and once completed, a message will appear confirming that the measurement has finished. Click OK, and you will notice that temperature and humidity are still being monitored, but no longer recorded since the run has ended. If we click ABORT, the program will fully stop.
+
+### Measurement of All Channels with Multiple Voltages
+
+The initial steps are the same as before. The difference comes next:
+
+- In VISA Settings, leave Custom Pads empty. This tells the program to measure all 256 channels.
+- We will use Voltage Files instead of a single voltage. Click the folder icon next to the input field to browse for a .txt file that we have previously prepared. The file should contain the voltage values we want to use. Custom Voltages must remain empty; otherwise, the program will take voltages from there instead of the file. Example: If we want values from 1 to 200 in steps of 1, the file should be formatted as:
+
+1  
+2  
+3  
+4  
+...  
+200  
+
+- In this case, we will use stabilization. Enable the stabilization switch. Set the desired voltage and time (e.g., 100V and 120 minutes). 
+- Adjust Bookkeeping Settings accordingly. 
+- At the top left, click the arrow, then click START, just like before.
+- When the message appears indicating the test has finished, click ABORT to fully stop the program.
+
+The total test duration depends on the measurement type, the voltage range and the number of channels selected.
+
+
+ 
+
+
+
+
+
 
 
 
