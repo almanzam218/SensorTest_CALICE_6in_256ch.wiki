@@ -14,7 +14,10 @@ Now there are 2 push buttons called Start and Abort, these are used to start and
 
 ![imagen](https://github.com/user-attachments/assets/a7ec4d77-28fe-4cb4-a144-2e76aead9c35)
 
-The next part is where we choose the different measurement settings, starting with the measurement type: CV, IV, CV+IV, debug and test contact. The first 3 options are the most important, if you want to do only an IV test ypuy will select the IV option. The debug is used for (poner aquí), and the test contact utility is to check that all the pins are making contact with the sensor.
+The next part is where we choose the different measurement settings, starting with the measurement type: CV, IV, CV+IV, debug and test contact. The first 3 options are the most important, if you want to do only an IV test just select the IV option. The debug is used for (poner aquí), and the test contact utility is to check that all the pins are making contact with the sensor.
+
+![imagen](https://github.com/user-attachments/assets/d57aa659-99bf-4274-9734-743086c21a3d)
+
 
 La polaridad???
 
@@ -91,7 +94,12 @@ Finally, we can observe the saved channel map. The first one corresponds to spec
 
 Now, a short tutorial on how to take a measurement of a single channel with a single voltage compared to all channels with multiple voltages.
 
-First of all, we must ensure that the sensor is in the correct position inside the probe station. To do this, we can use the microscope connected to the PC to check that the cross is centered. We also need to verify that all pins are making contact with the sensor. Then, using the I/O Port, we confirm that the instrumentation is being detected.
+First of all, we must ensure that the sensor is in the correct position inside the probe station. To do this, we can use the microscope connected to the PC to check that the cross is centered. We also need to verify that all pins are making contact with the sensor. Then, using the Keysight IO Libraries Suite, we confirm that the instrumentation is being detected.
+
+![imagen](https://github.com/user-attachments/assets/b1753f11-143d-4fe3-859d-e02b6305ffd4)
+
+![imagen](https://github.com/user-attachments/assets/46ea911a-cbd6-455c-99e6-e58a542fab9b)
+
 
 Next, we open the LabView program (.ivproj), and we should see the screen we discussed earlier. We adjust the VISA settings so that it matches our instrumentation code. These steps are always the same, regardless of the type of measurement we are going to perform. 
 
