@@ -14,14 +14,14 @@ Now there are 2 push buttons called Start and Abort, these are used to start and
 
 ![imagen](https://github.com/user-attachments/assets/a7ec4d77-28fe-4cb4-a144-2e76aead9c35)
 
-The next part is where we choose the different measurement settings, starting with the measurement type: CV, IV, CV+IV, debug and test contact. The first 3 options are the most important, if you want to do only an IV test just select the IV option. The debug is used for (poner aquí), and the test contact utility is to check that all the pins are making contact with the sensor.
+The next part is where we choose the different measurement settings, starting with the measurement type: CV, IV, CV+IV, debug and test contact. The first 3 options are the most important, if you want to do only an IV test just select the IV option. The debug mode runs the program without taking any measurements or generating files; it is only used to check that the program is working correctly. And, the test contact utility is to check that all the pins are making contact with the sensor.
 
 ![imagen](https://github.com/user-attachments/assets/d57aa659-99bf-4274-9734-743086c21a3d)
 
 
-La polaridad???
+The polarity section will be affected when generating the .txt file.
 
-The display needle es usado???
+The display needle will only be used if we use a probe tip on the probe card.
 
 In the custom pads we need to put the numbers of the channels that we want to apper on the map, if we don't put any number it will make the map for every channel.
 
@@ -29,7 +29,7 @@ The last part is the voltage at which the probe station will operate, if we are 
 - Voltages: 1, 5, 25, 50, 100 ⮕ Custom voltage.
 - Voltages: From 1 to 100, 1 voltage step ⮕ Voltage file.
 Notice that you only need to set the voltages depending on the type of test you are going to perform (IV and CV if you are doing a CV+IV test, only IV if you are doing an IV test and only CV if you are doing a CV test. 
-Para el debug y el test contact solo era un voltage, no???
+
 
 ![imagen](https://github.com/user-attachments/assets/35240530-2b2a-437e-b708-574cb381b314)
 
@@ -49,15 +49,16 @@ For example, if we allow the stabilization at 100 volts for 120 minutes (2 hours
 
 ![imagen](https://github.com/user-attachments/assets/2eb8c5d4-a759-49dd-a9f9-625b570647e5)
 
-The timing settings are used to set the time the program is going to wait between voltages or channels. The voltage delay is and the switch delay is???
+The timing settings are used to set the time the program is going to wait between voltages or channels. The voltage delay is the delay when the voltage changes, and the switch delay is the delay each time the channel changes.
 
 ![imagen](https://github.com/user-attachments/assets/47ca9cfc-4e93-4c49-9324-1ca8449be56d)
 
-Preguntar
+The Total Current/Voltage Every X Pads setting means it will display the values at every specified number of pads. If we set it to 1, it will show the total current for each voltage.
+The interlock must be enabled for the program to run; otherwise, an error will occur because the voltage is restricted.
 
 ![imagen](https://github.com/user-attachments/assets/6aa39f38-2ecc-4102-bef1-7a031bc34df2)
 
-The VISA settings is where we choose the intrumentation that we are using, at the bottom, under I/O, we need to enter the assigned name of the selected instrument, this can be seen on the I/O settings??
+The VISA settings is where we choose the intrumentation that we are using, at the bottom, under I/O, we need to enter the assigned name of the selected instrument, this can be seen on the Keysight IO Libraries Suite.
 
 ![imagen](https://github.com/user-attachments/assets/91b91653-8633-4cfb-82c7-1230d98ee196)
 
