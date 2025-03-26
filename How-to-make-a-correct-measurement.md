@@ -66,7 +66,7 @@ In this part we say where we want the data to be saved, also, if we want to save
 
 ![imagen](https://github.com/user-attachments/assets/96a10870-3ea3-489c-95e9-673195163bcd)
 
-The temperature and humidity are being measured in real-time, we have 2 temperatures and 2 humidities, (preguntar exactamente en que parte está cada una). In the image we can notice that there is section where humidity drops while temperature rises. This means these variables are inversely proportional, and if the clean room dehumidifier does not work properly, the temperature is affected.
+The temperature and humidity are being measured in real-time, we have 2 temperatures and 2 humidities because we have the switch card and the probe card. The switch card is hotter just because it includes every integrated circuit and the micro controller, these components release so much heat than any other. In the image we can notice that there is section where humidity drops while temperature rises. This means these variables are inversely proportional, and if the clean room dehumidifier does not work properly, the temperature is affected.
 
 ![imagen](https://github.com/user-attachments/assets/4f421498-98ad-4a30-80e6-e0007d02a219)
 
@@ -120,7 +120,7 @@ The program will start running, and once completed, a message will appear confir
 
 The initial steps are the same as before. The difference comes next:
 
-- In VISA Settings, leave Custom Pads empty. This tells the program to measure all 256 channels.
+- In Measurement Settings, leave Custom Pads empty. This tells the program to measure all 256 channels.
 - We will use Voltage Files instead of a single voltage. Click the folder icon next to the input field to browse for a .txt file that we have previously prepared. The file should contain the voltage values we want to use. Custom Voltages must remain empty; otherwise, the program will take voltages from there instead of the file. Example: If we want values from 1 to 200 in steps of 1, the file should be formatted as:
 
 1  
