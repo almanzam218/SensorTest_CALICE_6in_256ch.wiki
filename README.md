@@ -41,7 +41,7 @@ The Probe Station is not only an electronic device, it needs a solid and sturdy 
 
 [Here](https://github.com/almanzam218/SensorTest_CALICE_6in_256ch/wiki/Hardware) every Probe Station's structural element.
 
-## 5- Troubleshooting 
+## Troubleshooting 
 
 Error 802: Output voltage limited by interlock → Do not enable the LabVIEW program's interlock while the instrumentation's interlock is enabled too (check it)
 
@@ -55,14 +55,14 @@ Warning 5079: Consider using the rear triaxial connectors for better low-current
 
 This is not an error number, but notice if you are correctly using the front or rear connectors and if it is the same as the program has selected.
 
-## 6- PCIe cards instalation
+## 5- PCIe cards instalation
 
 * The 82351B is the selected one to allow the PC to communicate with the measurement and test instruments that use GPIB. The instruments used have a GPIB port, so the 82351B card is needed to enable the PC to communicate with them. Specifically, this card converts the computer's PCI Express bus into a GPIB controller.
 * There is also an other PCIe card installation needed to make a connection with a local network, with this we can be able to open a remote-window from other computer outside the room so we can control it from outside. For example with the command xfreerdp from linux (with this command, we open a x-widnows and control the Windows PC). The Gigabit TG-3468 is the one selected.
 
 [Here](https://github.com/almanzam218/SensorTest_CALICE_6in_256ch/wiki/PCIe-GPIB) are the instructions for a correct instalation.
 
-## 7- Microcontroller configuration
+## 6- Microcontroller configuration
 
 The IC75 is a Low-power, high-performance 8/16-bit AVR® microcontroller, in order for the Probe Station to work, it needs to be programmed.
 
