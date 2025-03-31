@@ -12,7 +12,7 @@ In case of error or malfunction, you can find a troubleshooting list with every 
 
 
 ## How to make a correct measurement
-[Here](https://github.com/almanzam218/SensorTest_CALICE_6in_256ch/wiki/How-to-make-a-correct-measurement)
+Follow these steps to ensure a correct measurement: [Here](https://github.com/almanzam218/SensorTest_CALICE_6in_256ch/wiki/How-to-make-a-correct-measurement)
 
 
 ## Instrumentation
