@@ -71,7 +71,7 @@ Coaxial connection (BNC):
 
 ![coaxcial](https://github.com/user-attachments/assets/0879aced-aac6-4953-b75e-f215cd6a9f65)
 
-The connection is made in the rear panel (input channel 1):
+The connection is made in KEITHLEY 6482 DUAL-CHANNEL PICOAMMETER/VOLTAGE SOURCE rear panel (input channel 1):
 
 ![image](https://github.com/user-attachments/assets/632b10e9-b821-4b08-9473-574f18017909)
 
