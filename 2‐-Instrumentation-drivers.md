@@ -29,6 +29,12 @@ You can download the drivers used.
 
 ![6482_KEITHLEY](https://github.com/user-attachments/assets/9a2e2692-212c-4e15-aa35-af4c16ca805e)
   
+To instal the drivers on LabView follow the next steps:
 
+* Download the .zip file from the wiki
 
-  
+* Unzip the file
+
+* Go to `C:\Program Files (x86)\National Instruments\LabVIEW 2020\instr.lib`
+
+* Place the unzipped file
