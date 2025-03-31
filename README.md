@@ -11,11 +11,11 @@ The following list has some instructions about the drivers installation for the 
 In case of error or malfunction, you can find a troubleshooting list with every problem we have faced. The PCIe-GPIB card instalation is named too to do find out that it is correctly installed.
 
 
-## How to make a correct measurement
+## 1- How to make a correct measurement
 Follow these steps to ensure a correct measurement: [Here](https://github.com/almanzam218/SensorTest_CALICE_6in_256ch/wiki/How-to-make-a-correct-measurement)
 
 
-## Instrumentation
+## 2- Instrumentation
 The LabVIEW version is the 2020 one, but not all drivers are available for that version. In that case, the optimal controller version is the latest one before 2020.
 The instruments set consist of: 
 * **KEITHLEY 6487 PICOAMMETER/VOLTAGE SOURCE** **(NOT USING NOW)**
@@ -25,7 +25,7 @@ The instruments set consist of:
 
 [Here](https://github.com/almanzam218/SensorTest_CALICE_6in_256ch/wiki/Instrumentation-drivers) every driver used for instrumentation.
 
-## Cable connection
+## 3- Cable connection
 
 To control the LabVIEW program, it is important to link correctly every section. There are different cable in our set up:
 * **IEEE-488 GPIB** to connect the instrumentation between them (daisy connection) and the PC (daisy connection).
@@ -35,13 +35,13 @@ To control the LabVIEW program, it is important to link correctly every section.
 
 [Here](https://github.com/almanzam218/SensorTest_CALICE_6in_256ch/wiki/Cable-connection) the steps to follow for a well done connection.
 
-## Hardware
+## 4- Hardware
 
 The Probe Station is not only an electronic device, it needs a solid and sturdy structure for the optimal performance and user comfort. Various elements have been added to complete the Probe Station structure.
 
 [Here](https://github.com/almanzam218/SensorTest_CALICE_6in_256ch/wiki/Hardware) every Probe Station's structural element.
 
-## Troubleshooting 
+## 5- Troubleshooting 
 
 Error 802: Output voltage limited by interlock → Do not enable the LabVIEW program's interlock while the instrumentation's interlock is enabled too (check it)
 
@@ -55,14 +55,14 @@ Warning 5079: Consider using the rear triaxial connectors for better low-current
 
 This is not an error number, but notice if you are correctly using the front or rear connectors and if it is the same as the program has selected.
 
-## PCIe cards instalation
+## 6- PCIe cards instalation
 
 * The 82351B is the selected one to allow the PC to communicate with the measurement and test instruments that use GPIB. The instruments used have a GPIB port, so the 82351B card is needed to enable the PC to communicate with them. Specifically, this card converts the computer's PCI Express bus into a GPIB controller.
 * There is also an other PCIe card installation needed to make a connection with a local network, with this we can be able to open a remote-window from other computer outside the room so we can control it from outside. For example with the command xfreerdp from linux (with this command, we open a x-widnows and control the Windows PC). The Gigabit TG-3468 is the one selected.
 
 [Here](https://github.com/almanzam218/SensorTest_CALICE_6in_256ch/wiki/PCIe-GPIB) are the instructions for a correct instalation.
 
-## Microcontroller configuration
+## 7- Microcontroller configuration
 
 The IC75 is a Low-power, high-performance 8/16-bit AVR® microcontroller, in order for the Probe Station to work, it needs to be programmed.
 
