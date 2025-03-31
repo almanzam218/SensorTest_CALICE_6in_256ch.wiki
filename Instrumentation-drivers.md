@@ -17,12 +17,15 @@ You can download the drivers used.
 
 * KEYSIGHT E4980AL LCR Meter 20Hz-300KHz → [agilent_e4980.zip](https://github.com/user-attachments/files/19532761/agilent_e4980.zip)
 
+* Driver → https://docs.rs-online.com/986f/A700000008891019.pdf
 
 
 ![KEYSIGHT E4980AL LCR Meter 20Hz-300KHz](https://github.com/user-attachments/assets/4201a658-e798-4b47-9a24-555f519e6e86)
 
 
 * KEITHLEY 6482 DUAL-CHANNEL PICOAMMETER/VOLTAGE SOURCE → [keithley_648x_series.zip](https://github.com/user-attachments/files/17945415/keithley_648x_series.zip)
+
+* Driver → https://docs.rs-online.com/8834/0900766b8118022e.pdf
 
 ![6482_KEITHLEY](https://github.com/user-attachments/assets/9a2e2692-212c-4e15-aa35-af4c16ca805e)
   
