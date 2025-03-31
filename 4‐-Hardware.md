@@ -91,7 +91,7 @@ Nozzle:
 
 ![IMG_20240717_093556](https://github.com/user-attachments/assets/c8364231-8368-4710-81b7-0b2b5d8871cd)
 
-Nombre de la pieza (preguntar):
+Plastic support blocks:
 
 That piece serves two functions:
 Providing rigidity to the pin area assembly by connecting it to the upper PCB, reducing the cantilever effect and adjusting the separation between both PCBs to ensure parallelism with the chuck.
