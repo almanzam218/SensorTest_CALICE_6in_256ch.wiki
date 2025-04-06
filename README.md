@@ -33,7 +33,7 @@ To control the LabVIEW program, it is important to link correctly every section.
 * **USB** from type A to type B, used to connect the Probe Station to the PC and to power the Probe Station.
 * **BNC cable** from BNC to BNC, used for the connection between the Probe Station and the instrumentation.
 
-[Here](https://github.com/almanzam218/SensorTest_CALICE_6in_256ch/wiki/Cable-connection) the steps to follow for a well done connection.
+[Here](https://github.com/almanzam218/SensorTest_CALICE_6in_256ch/wiki/3%E2%80%90-Cable-connection) the steps to follow for a well done connection.
 
 ## 4- Hardware
 
