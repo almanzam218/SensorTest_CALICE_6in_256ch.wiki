@@ -1,6 +1,7 @@
 # Probe Station
 
-The Probe Station is an instrumentation system used to test silicon sensors, it is essentially an electronic setup with precise accessories that make it easier to use. One of its functions is to create a vacuum that polarizes the sensor. 
+The Probe Station is an instrumentation system used to test silicon sensors, it is essentially an electronic setup with precise accessories that make it easier to use. One of its functions is to apply an electric field that polarizes the sensor.
+It also creates a vacuum to hold the sensor under test. 
 
 ### Release: Still working.
 
