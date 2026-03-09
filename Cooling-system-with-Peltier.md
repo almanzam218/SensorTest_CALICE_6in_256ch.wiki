@@ -5,6 +5,8 @@ Airflow forced by fans improves the heat exchange efficiency and prevents conden
 Using a temperature probe, the system provides a feedback control to stabilize the probe station around the desired temperature.
 A control algorithm called PID (**p**roportional, **i**ntegrative, **d**erivative) is also implemented.
 
+![Peltier TTS AA-100-24-44](image/Peltier-AA-100-24-44-large.png)
+
 A commercial thermoelectric assembly by the Tark Thermal Solutions `AA-100-24-44` was selected.
 A GUI on Windows platform is provided after setup for users to control the operational parameters, including the speed of cooling, the feedback oscillation of temperature, etc.
 
