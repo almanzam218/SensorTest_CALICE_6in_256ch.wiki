@@ -68,3 +68,8 @@ This is not an error number, but notice if you are correctly using the front or 
 The IC75 is a Low-power, high-performance 8/16-bit AVR® microcontroller, in order for the Probe Station to work, it needs to be programmed.
 
 [Here](../6‐-Microcontroller-programming) are the steps to follow to do a correct programming.
+
+## [Cooling system](../Cooling-system-with-Peltier)
+A thermalelectric cooler utilizing the Peltier effect is implemented for the probe station.
+When properly configured, its feedback control system stabilizes the probe station around the desired temperature.
+Check [this document](https://cernbox.cern.ch/pdf-viewer/eos/project/d/drd6-vlc-silicon/equipment/TTK-Peltiers/Peltier_System_Manual.pdf) (CERNBOX permission required) for details.
