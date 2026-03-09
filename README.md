@@ -12,7 +12,7 @@ In case of error or malfunction, you can find a troubleshooting list with every 
 
 
 ## 1- How to make a correct measurement
-Follow these steps to ensure a correct measurement: [Here](https://github.com/almanzam218/SensorTest_CALICE_6in_256ch/wiki/How-to-make-a-correct-measurement)
+Follow these steps to ensure a correct measurement: [Here](../1‐-How-to-make-a-correct-measurement)
 
 
 ## 2- Instrumentation
@@ -23,7 +23,7 @@ The instruments set consist of:
 * **KEYSIGHT E4980AL LCR Meter 20Hz-300KHz**
 * **KEITHLEY 6482 DUAL-CHANNEL PICOAMMETER/VOLTAGE SOURCE**
 
-[Here](https://github.com/almanzam218/SensorTest_CALICE_6in_256ch/wiki/Instrumentation-drivers) every driver used for instrumentation.
+[Here](../2‐-Instrumentation-drivers) every driver used for instrumentation.
 
 ## 3- Cable connection
 
@@ -33,13 +33,13 @@ To control the LabVIEW program, it is important to link correctly every section.
 * **USB** from type A to type B, used to connect the Probe Station to the PC and to power the Probe Station.
 * **BNC cable** from BNC to BNC, used for the connection between the Probe Station and the instrumentation.
 
-[Here](https://github.com/almanzam218/SensorTest_CALICE_6in_256ch/wiki/3%E2%80%90-Cable-connection) the steps to follow for a well done connection.
+[Here](../3‐-Cable-connection) the steps to follow for a well done connection.
 
 ## 4- Hardware
 
 The Probe Station is not only an electronic device, it needs a solid and sturdy structure for the optimal performance and user comfort. Various elements have been added to complete the Probe Station structure.
 
-[Here](https://github.com/almanzam218/SensorTest_CALICE_6in_256ch/wiki/Hardware) every Probe Station's structural element.
+[Here](../4‐-Hardware) every Probe Station's structural element.
 
 ## Troubleshooting 
 
@@ -60,10 +60,10 @@ This is not an error number, but notice if you are correctly using the front or 
 * The 82351B is the selected one to allow the PC to communicate with the measurement and test instruments that use GPIB. The instruments used have a GPIB port, so the 82351B card is needed to enable the PC to communicate with them. Specifically, this card converts the computer's PCI Express bus into a GPIB controller.
 * There is also an other PCIe card installation needed to make a connection with a local network, with this we can be able to open a remote-window from other computer outside the room so we can control it from outside. For example with the command xfreerdp from linux (with this command, we open a x-widnows and control the Windows PC). The Gigabit TG-3468 is the one selected.
 
-[Here](https://github.com/almanzam218/SensorTest_CALICE_6in_256ch/wiki/PCIe-GPIB) are the instructions for a correct instalation.
+[Here](../5‐-PCIe-cards) are the instructions for a correct instalation.
 
 ## 6- Microcontroller configuration
 
 The IC75 is a Low-power, high-performance 8/16-bit AVR® microcontroller, in order for the Probe Station to work, it needs to be programmed.
 
-[Here](https://github.com/almanzam218/SensorTest_CALICE_6in_256ch/wiki/Microcontroller-programming) are the steps to follow to do a correct programming.
+[Here](../6‐-Microcontroller-programming) are the steps to follow to do a correct programming.
